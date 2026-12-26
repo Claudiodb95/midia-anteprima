@@ -1,0 +1,40 @@
+/* Midia, prototipo finale: conversazione tra iscritti e segreteria. Condiviso da area-messaggi.html e pannello-messaggi.html.
+   Si carica dopo stile.css e stile-moduli.css, usa solo i loro token.
+   .mio = messaggio di chi guarda la pagina (l'iscritto nella sua area, la segreteria nel pannello). .loro = l'altra parte.
+   Non deve somigliare all'assistente: sempre il nome di chi scrive, nessuna pillola, nessuna bussola, nessun "sta scrivendo".
+
+   <ol class="conv-m">
+     <li class="giorno-m">Oggi</li>
+     <li class="nuovi-m">Messaggi nuovi</li>
+     <li class="msg loro"><p class="msg-chi">Segreteria Midia</p><div class="msg-testo"><p class="msg-corso">ICDL Base</p><p>Testo</p></div><p class="msg-ora">10:20</p></li>
+     <li class="msg mio">… <p class="msg-ora"><span class="msg-stato letto">Letto</span> 10:20</p></li>
+   </ol> */
+.conv-m { display: grid; gap: 1.25rem; }
+.msg { display: grid; gap: 0.3rem; justify-self: start; justify-items: start; max-width: min(34rem, 88%); min-width: 0; }
+.msg.mio { justify-self: end; justify-items: end; }
+.msg-chi { font-size: 0.9375rem; font-weight: 700; color: var(--blu-scuro); }
+.msg-testo { background: #fff; border: 1.5px solid var(--linea); border-radius: 20px 20px 20px 6px; padding: 0.85rem 1.15rem; font-size: 1.125rem; line-height: 1.5; overflow-wrap: anywhere; white-space: pre-line; }
+.mio .msg-testo { background: var(--blu-velo); border-color: var(--blu-velo); border-radius: 20px 20px 6px 20px; }
+.msg-corso { font-size: 0.9375rem; font-weight: 650; color: var(--testo-2); margin-bottom: 0.25rem; }
+.msg-ora { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.6rem; font-size: 0.9375rem; color: var(--testo-2); }
+.msg-stato { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 650; }
+.msg-stato .i { width: 1.15em; height: 1.15em; }
+.msg-stato.letto { color: var(--acqua-scuro); }
+.msg-stato.fallito { color: var(--errore); }
+.giorno-m, .nuovi-m { display: flex; align-items: center; gap: 0.9rem; font-size: 0.9375rem; font-weight: 650; color: var(--testo-2); }
+.giorno-m::before, .giorno-m::after, .nuovi-m::before, .nuovi-m::after { content: ""; flex: 1; height: 1px; background: var(--linea); }
+.nuovi-m { color: var(--blu); }
+.nuovi-m::before, .nuovi-m::after { background: var(--blu); }
+
+/* Numero di messaggi da leggere: sempre con un testo accanto o per lettori di schermo */
+.conta-m { display: inline-grid; place-items: center; min-width: 1.6em; height: 1.6em; padding: 0 0.4em; border-radius: 99px; background: var(--blu); color: #fff; font-size: 0.9375rem; font-weight: 750; line-height: 1; }
+
+/* Campo per scrivere: testo da 18 px (sotto 16 px iPhone ingrandisce la pagina), pulsante con la parola */
+.scrivi-m { display: grid; gap: 0.6rem; min-width: 0; }
+.scrivi-m > label { font-weight: 650; color: var(--blu-scuro); }
+.scrivi-m .campo-m { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.6rem; align-items: end; }
+.scrivi-m textarea { display: block; width: 100%; min-height: 52px; max-height: 10.5rem; resize: none; padding: 0.75rem 1rem; border: 1.5px solid var(--bordo-campo); border-radius: var(--r-campo); background: #fff; color: var(--testo); font-family: inherit; font-size: 1.125rem; line-height: 1.45; }
+.scrivi-m textarea:hover { border-color: var(--blu); }
+.scrivi-m textarea[aria-invalid] { border: 2px solid var(--errore); }
+.scrivi-m .errore:empty, .scrivi-m .conto-m:empty { display: none; }
+.scrivi-m .conto-m { font-size: 0.9375rem; color: var(--testo-2); }

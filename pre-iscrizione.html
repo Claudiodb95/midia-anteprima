@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pre-iscrizione | Midia Scrl</title>
+<link rel="icon" href="img/midia-simbolo.svg">
+<link rel="stylesheet" href="stile.css">
+<link rel="stylesheet" href="stile-moduli.css">
+</head>
+<body data-pagina="pre-iscrizione">
+<a class="salta" href="#contenuto">Salta al contenuto</a>
+<header class="testata">
+  <div class="w">
+    <a class="logo" href="home.html" aria-label="Midia Scrl, home"><img src="img/midia-logo.svg" alt="Midia Scrl" width="739" height="245"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="catalogo.html">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <div class="testata-dx">
+      <a class="btn btn-s area" href="accedi.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.7-6 7.5-6s6.700 2 7.500 6"/></svg>Area Iscritti</a>
+      
+      <button class="icona-btn apri" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h16"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu mobile"><ul><li><a href="catalogo.html">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <a class="btn" href="accedi.html">Area Iscritti</a>
+  </div>
+</header>
+<main id="contenuto">
+<div class="pagina accesso pre a-lavoro" data-testa-corso><div class="w"><a class="link indietro" href="corso.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12h15M13 5.5l6.5 6.5-6.5 6.5"/></svg><span data-c="t">Facilitatore linguistico e di accompagnamento</span></a><h1>Pre-iscrizione</h1><p class="intro">La segreteria legge la tua richiesta e ti risponde. Per iscriverti online devi avere almeno 18 anni.</p><p><span class="tag" data-c="l">Se cerchi lavoro</span></p></div></div>
+<div class="stretto medio"><div class="modulo" id="wizard">
+<div class="avanzamento tre" hidden><p>Passo <span data-n>1</span> di <span data-di>3</span></p><div aria-hidden="true"><i class="on"></i><i></i><i></i></div></div>
+<section class="passo" data-passo="requisiti" aria-labelledby="t-requisiti"><h2 id="t-requisiti" tabindex="-1">Prima di iniziare</h2><p class="spazio-b" id="req-intro"></p><form data-m="requisiti" novalidate><div class="riassunto-spazio"></div><div id="domande"></div><p class="piano">Non sai cosa rispondere? Chiama la segreteria: <a href="tel:+390968200150">0968 200150</a></p><div class="azioni passo-az"><button class="btn " type="submit">Continua</button></div></form></section>
+<section class="passo" data-passo="nonadatto" hidden aria-labelledby="t-nonadatto"><h2 id="t-nonadatto" tabindex="-1">Questo corso non è adatto a te, per ora</h2><div class="pila"><p id="dipende"></p><ul class="punti" id="mancanti"></ul><p>Ci sono altri percorsi che possono fare al caso tuo: guarda gli altri corsi o parlane con noi in un orientamento gratuito.</p><div class="azioni"><a class="btn " href="catalogo.html">Altri corsi per te</a><a class="btn btn-2" href="contatti.html">Prenota un orientamento</a></div><div><button class="btn btn-3" type="button" data-indietro>Modifica le risposte</button></div></div></section>
+<section class="passo" data-passo="account" hidden aria-labelledby="t-account"><h2 id="t-account" tabindex="-1">Il tuo account</h2><div class="prima-v"><h3>È la prima volta?</h3><p>Crea un account. Ti inviamo un'email per confermare, poi riprendi da qui.</p><a class="btn btn-2" href="registrati.html" data-reg>Crea un account</a></div><h3>Hai già un account?</h3><form data-m="account" novalidate><div class="riassunto-spazio"></div><div class="campo "><label for="k-email">Email</label><input type="email" id="k-email" name="email" autocomplete="email"></div><div class="campo "><label for="k-password">Password</label><input type="password" id="k-password" name="password" autocomplete="current-password"></div><div class="azioni passo-az"><button class="btn " type="submit">Accedi</button><button class="btn btn-2" type="button" data-indietro>Indietro</button></div><div class="sotto"><p><a href="password-dimenticata.html">Password dimenticata?</a></p></div></form></section>
+<section class="passo" data-passo="dati" hidden aria-labelledby="t-dati"><h2 id="t-dati" tabindex="-1">I tuoi dati</h2><form data-m="dati" novalidate><div class="riassunto-spazio"></div><div class="due-campi"><div class="campo "><label for="k-firstName">Nome</label><input type="text" id="k-firstName" name="firstName" data-obb="Inserisci il nome." data-re="^[\p{L}\p{M}][\p{L}\p{M} '’.\-]*$" data-rem="Inserisci il nome." aria-required="true" autocomplete="given-name"></div><div class="campo "><label for="k-lastName">Cognome</label><input type="text" id="k-lastName" name="lastName" data-obb="Inserisci il cognome." data-re="^[\p{L}\p{M}][\p{L}\p{M} '’.\-]*$" data-rem="Inserisci il cognome." aria-required="true" autocomplete="family-name"></div></div>
+<div class="campo "><label for="k-phone">Telefono</label><input type="tel" id="k-phone" name="phone" data-obb="Inserisci un numero di telefono valido (solo cifre, eventualmente con il prefisso +39)." data-re="^\+?[0-9][0-9 ]{5,19}$" data-rem="Inserisci un numero di telefono valido (solo cifre, eventualmente con il prefisso +39)." aria-required="true" autocomplete="tel" inputmode="tel"></div>
+<div class="campo "><label for="k-codiceFiscale">Codice fiscale</label><p class="aiuto-c" id="k-codiceFiscale-h">Lo usiamo per la tua iscrizione e lo conserviamo cifrato. La data di nascita la ricaviamo da qui.</p><input type="text" id="k-codiceFiscale" name="codiceFiscale" aria-describedby="k-codiceFiscale-h" data-d="k-codiceFiscale-h" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="20" aria-required="true"></div>
+<div class="proto"><p><strong>Prototipo.</strong> Non scrivere il tuo codice fiscale. Usane uno finto:</p><div class="azioni"><button class="btn btn-2 btn-s" type="button" data-cf="XXXXXX00X00X000X">Maggiorenne</button><button class="btn btn-2 btn-s" type="button" data-cf="XXXXXX10X00X000X">Minorenne</button></div></div>
+<p id="nascita" role="status"></p><div class="azioni passo-az"><button class="btn " type="submit">Continua</button><button class="btn btn-2" type="button" data-indietro>Indietro</button></div></form></section>
+<section class="passo" data-passo="sede" hidden aria-labelledby="t-sede"></section>
+<section class="passo" data-passo="consensi" hidden aria-labelledby="t-consensi"><h2 id="t-consensi" tabindex="-1">Consensi</h2><form data-m="consensi" novalidate><div class="riassunto-spazio"></div><div class="campo "><label for="k-heardFrom">Come ci hai conosciuto? (facoltativo)</label><select id="k-heardFrom" name="heardFrom"><option value="">Preferisco non rispondere</option><option value="instagram">Instagram</option><option value="facebook">Facebook</option><option value="google">Google</option><option value="passaparola">Passaparola</option><option value="centro_impiego">Centro per l'impiego</option><option value="altro">Altro</option></select></div>
+<p>Leggi l'<a href="privacy.html" target="_blank" rel="noopener">informativa sulla privacy</a> (si apre in una nuova scheda).</p>
+<div class="spunta "><input type="checkbox" id="k-servizio" name="servizio" data-obb="Per inviare la pre-iscrizione serve il consenso al trattamento dei dati per il servizio."><label for="k-servizio">Ho letto l'informativa e acconsento al trattamento dei miei dati per gestire la pre-iscrizione e il corso (obbligatorio).</label></div>
+<div class="spunta "><input type="checkbox" id="k-marketing" name="marketing"><label for="k-marketing">Voglio ricevere via email e WhatsApp le novità sui nuovi corsi di Midia (facoltativo, puoi revocarlo quando vuoi).</label></div>
+<div class="azioni passo-az"><button class="btn " type="submit">Invia la pre-iscrizione</button><button class="btn btn-2" type="button" data-indietro>Indietro</button></div></form></section>
+</div><aside class="proto" aria-label="Note del prototipo"><p><strong>Prototipo.</strong> Le domande sui requisiti sono di esempio. Dati inventati: non viene inviato nulla. Guarda un altro caso:</p><ul><li><a href="pre-iscrizione.html">Senza account: 3 passi</a></li><li><a href="pre-iscrizione.html?account=1">Con un account: 2 passi</a></li><li><a href="pre-iscrizione.html?corso=pcacademy">Corso senza requisiti</a></li></ul></aside></div>
+</main>
+<footer class="piede su-blu">
+  <div class="w">
+    <div class="piede-g">
+      <div>
+        <img src="img/midia-logo-bianco.svg" alt="Midia Scrl" width="739" height="245">
+        <address>Via Lissania 22, 88046 Lamezia Terme (CZ)<br>P.IVA 01801900794<br>Tel. <a href="tel:+390968200150">0968 200150</a><br><a href="mailto:info@midia.it">info@midia.it</a><br>PEC <a href="mailto:midia@pec.it">midia@pec.it</a></address>
+      </div>
+      <nav aria-label="Link del sito"><h2>Esplora</h2><ul><li><a href="catalogo.html">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li><li><a href="lavora-con-noi.html">Lavora con noi</a></li><li><a href="sei-disoccupato.html">Sei disoccupato?</a></li><li><a href="vuoi-formarti.html">Vuoi formarti?</a></li><li><a href="hai-un-idea.html">Hai un'idea?</a></li></ul></nav>
+      <div>
+        <h2>Accreditamenti</h2>
+        <p>Accreditata dalla Regione Calabria per la Formazione (dal 2006) e per i Servizi al Lavoro (dal 2017).</p>
+        <div class="social"><a href="https://www.facebook.com/Midiascrl" target="_blank" rel="noopener noreferrer" aria-label="Facebook di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.500V7c0-.8.4-1 1-1h2V2.500h-3c-3 0-4 2-4 4.300v1.700H7.500V12H10v9.500h4V12h2.700l.5-3.500H14Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/midiascrl" target="_blank" rel="noopener noreferrer" aria-label="Instagram di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.200" cy="6.800" r="1.200" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/midiascrl" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><rect x="3.500" y="9" width="4" height="11.500"/><circle cx="5.500" cy="5.200" r="2.200"/><path d="M10 9h3.800v1.700c.6-1.100 2-2 3.900-2 3.200 0 3.800 2.100 3.800 4.800v7H17.500v-6.200c0-1.500 0-3.200-2-3.200s-2.300 1.500-2.300 3.100v6.300H10V9Z"/></g></svg></a></div>
+      </div>
+    </div>
+    <div class="riga"><span>© 2026 Midia Scrl</span><a href="privacy.html">Privacy</a><a href="cookie.html">Cookie</a><button type="button" data-cookie>Preferenze cookie</button></div>
+  </div>
+</footer>
+<section class="cookie" id="cookie" aria-label="Preferenze sui cookie" hidden>
+  <div class="w" style="width:min(1200px,100%)">
+    <h2 tabindex="-1">Cookie</h2>
+    <p>Usiamo cookie tecnici per far funzionare il sito. Con il tuo consenso usiamo anche cookie di statistica (Google Analytics) e di marketing (Meta e Google Ads), per capire come arrivi da noi e misurare le nostre campagne. Puoi accettare, rifiutare o scegliere; puoi cambiare idea quando vuoi da «Preferenze cookie» in fondo alla pagina. <a href="cookie.html">Informativa sui cookie</a></p>
+    <fieldset hidden><legend>Scegli quali cookie accettare</legend>
+      <div class="spunta"><input type="checkbox" id="c-necessari" name="necessari" checked disabled><label for="c-necessari"><strong>Necessari</strong> (sempre attivi): fanno funzionare il sito e ricordano questa scelta.</label></div>
+      <div class="spunta"><input type="checkbox" id="c-statistiche" name="statistiche"><label for="c-statistiche"><strong>Statistiche</strong>: Google Analytics conta le visite e registriamo da quale campagna arrivi (per 90 giorni), così sappiamo quali annunci funzionano.</label></div>
+      <div class="spunta"><input type="checkbox" id="c-marketing" name="marketing"><label for="c-marketing"><strong>Marketing</strong>: Meta Pixel e Google Ads misurano i risultati delle nostre pubblicità su Facebook, Instagram e Google.</label></div>
+    </fieldset>
+    <div class="scelta-c"><button class="btn" type="button" data-chiudi>Rifiuta</button><button class="btn" type="button" data-chiudi>Accetta</button><button class="btn btn-3" type="button" data-personalizza>Personalizza</button><button class="btn btn-2" type="button" data-salva hidden>Salva le scelte</button></div>
+  </div>
+</section>
+<script src="script.js"></script>
+<script src="script-moduli.js"></script>
+</body>
+</html>

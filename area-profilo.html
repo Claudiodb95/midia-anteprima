@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Il tuo profilo | Midia Scrl</title>
+<link rel="icon" href="img/midia-simbolo.svg">
+<link rel="stylesheet" href="stile.css">
+<link rel="stylesheet" href="stile-moduli.css">
+<link rel="stylesheet" href="stile-messaggi.css">
+</head>
+<body data-pagina="area-profilo">
+<a class="salta" href="#contenuto">Salta al contenuto</a>
+<header class="testata">
+  <div class="w">
+    <a class="logo" href="home.html" aria-label="Midia Scrl, home"><img src="img/midia-logo.svg" alt="Midia Scrl" width="739" height="245"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="catalogo.html">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <div class="testata-dx">
+      <a class="btn btn-s area" href="area-iscritti.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.7-6 7.5-6s6.700 2 7.500 6"/></svg>Area Iscritti</a><a class="btn btn-2 btn-s area" href="home.html">Esci</a>
+      
+      <button class="icona-btn apri" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h16"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu mobile"><ul><li><a href="catalogo.html">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <a class="btn" href="area-iscritti.html">Area Iscritti</a><a class="btn btn-2" href="home.html">Esci</a>
+  </div>
+</header>
+<main id="contenuto" class="area-m">
+<div class="pagina area-testa"><div class="w"><h1 class="h1-area">Il tuo profilo</h1><div data-nav="profilo"></div></div></div>
+<div class="w area-g"><div class="col-a profilo-a">
+<section aria-labelledby="dati"><div><h2 id="dati">I miei dati</h2><p>Ci servono per la tua iscrizione.</p></div><div class="pila">
+<dl class="righe-dati"><div><dt>Nome e cognome</dt><dd><span data-chi="nome"></span> <span data-chi="cognome"></span></dd></div><div><dt>Email</dt><dd data-chi="email"></dd></div><div><dt>Data di nascita</dt><dd id="nato"></dd></div><div><dt>Codice fiscale</dt><dd><span translate="no">XXXXXX**********</span></dd></div><div><dt>Telefono</dt><dd class="tel-r"><span id="tel-ora">000 0000000</span><button type="button" class="btn btn-2 btn-s" id="tel-apri">Cambia<span class="solo-lettore"> il telefono</span></button></dd></div></dl>
+<form data-m="telefono" novalidate hidden><div class="riassunto-spazio"></div><div class="campo"><label for="k-phone">Nuovo numero di telefono</label><p class="aiuto-c" id="k-phone-h">Per esempio 333 1234567 oppure +39 333 1234567.</p><input type="tel" id="k-phone" name="phone" aria-describedby="k-phone-h" data-d="k-phone-h" data-obb="Scrivi il numero: solo cifre e spazi. All'inizio puoi mettere +39." data-re="^\+?[0-9][0-9 ]{5,19}$" data-rem="Scrivi il numero: solo cifre e spazi. All'inizio puoi mettere +39." aria-required="true" autocomplete="tel" inputmode="tel" maxlength="25"></div><div class="azioni"><button class="btn" type="submit">Salva il numero</button><button class="btn btn-2" type="button" id="tel-no">Annulla</button></div></form>
+<div id="tel-esito" aria-live="polite"></div>
+<p>Un altro dato è sbagliato? <a href="area-messaggi.html">Scrivi alla segreteria</a>.</p></div></section>
+<section aria-labelledby="consensi"><div><h2 id="consensi">Cosa ho accettato</h2><p>Qui vedi come possiamo usare i tuoi dati.</p></div><div class="pila">
+<div class="consenso"><p><strong>Usare i tuoi dati per l'iscrizione e il corso: sì.</strong></p><p>Senza questo non possiamo iscriverti. <a href="privacy.html">Leggi l'informativa sulla privacy</a>.</p></div>
+
+<form id="pubblicita-si" data-m="comunicazioni" novalidate data-ok-t="Scelta salvata" data-ok="Puoi cambiare idea quando vuoi."><p><strong>Vuoi ricevere notizie sui nuovi corsi?</strong></p><div class="spunta"><input type="checkbox" id="k-marketing" name="marketing"><label for="k-marketing">Acconsento a ricevere comunicazioni promozionali (novità, nuovi corsi e iniziative di Midia Scrl). Posso cambiare idea in ogni momento: non influisce sulle iscrizioni.</label></div><div id="prof-news" class="sotto-spunta"><div class="spunta"><input type="checkbox" id="k-newsletter" name="newsletter" aria-describedby="k-newsletter-h" disabled><label for="k-newsletter">Voglio ricevere anche la newsletter: corsi e notizie di Midia nella mia email.</label></div><p class="aiuto-c" id="k-newsletter-h">Per averla serve prima la spunta qui sopra.</p></div><p class="piano">Le email sulla tua iscrizione arrivano sempre, anche se qui dici di no.</p><div class="esito-spazio" aria-live="polite"></div><div><button class="btn" type="submit">Salva la scelta</button></div></form>
+</div></section>
+<section aria-labelledby="promemoria" id="prof-prom"><div><h2 id="promemoria">Promemoria delle lezioni</h2><p id="prom-quando"></p></div><div class="pila"><label class="interr"><span id="prom-l">Ricordami le lezioni con un'email</span><input type="checkbox" role="switch" id="k-prom" aria-describedby="prom-h"><b aria-hidden="true" id="prom-s"></b></label><p id="prom-h">Se una lezione è spostata o annullata, ti scriviamo sempre, anche se qui è spento.</p><p class="nota-a" id="prom-e" role="status"></p></div></section>
+<section aria-labelledby="accesso"><div><h2 id="accesso">Come entro</h2><p>Entri con la tua email e la tua password.</p></div><div class="pila"><p>Per cambiare la password ti inviamo un'email con un link.</p><div class="azioni"><a class="btn btn-2" href="password-dimenticata.html">Cambia la password</a><a class="btn btn-2" href="home.html">Esci</a></div></div></section>
+<section aria-labelledby="cancellazione"><div><h2 id="cancellazione">Cancellare il mio account</h2><p>Serve solo se non vuoi più usare l'Area Iscritti.</p></div><div id="canc"><div data-canc="1"><button class="btn btn-2" type="button" id="canc-apri">Voglio cancellare l'account</button></div>
+<div data-canc="2" class="riquadro grave pila" hidden><h3 tabindex="-1">Vuoi davvero cancellare l'account?</h3><p>La segreteria cancella l'account e i tuoi dati entro 30 giorni dalla richiesta. Alcuni dati possono restare, se la legge lo chiede: per esempio per i corsi finanziati.</p><p>Fino a quel momento puoi ancora usare l'Area Iscritti.</p><div class="azioni"><button class="btn btn-2" type="button" id="canc-no">No, torna indietro</button><button class="btn" type="button" id="canc-si">Sì, chiedi la cancellazione</button></div></div>
+<div data-canc="3" hidden><div class="alert ok" tabindex="-1"><p>Richiesta inviata</p><div><p>La segreteria cancella l'account e i tuoi dati entro 30 giorni dalla richiesta. Alcuni dati possono restare, se la legge lo chiede: per esempio per i corsi finanziati.</p><p>Prototipo: non è stato inviato nulla.</p></div></div></div></div></section>
+<div data-casi></div>
+</div><div data-aiuto></div></div>
+<div data-barra></div>
+</main>
+<footer class="piede su-blu">
+  <div class="w">
+    <div class="piede-g">
+      <div>
+        <img src="img/midia-logo-bianco.svg" alt="Midia Scrl" width="739" height="245">
+        <address>Via Lissania 22, 88046 Lamezia Terme (CZ)<br>P.IVA 01801900794<br>Tel. <a href="tel:+390968200150">0968 200150</a><br><a href="mailto:info@midia.it">info@midia.it</a><br>PEC <a href="mailto:midia@pec.it">midia@pec.it</a></address>
+      </div>
+      <nav aria-label="Link del sito"><h2>Esplora</h2><ul><li><a href="catalogo.html">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li><li><a href="lavora-con-noi.html">Lavora con noi</a></li><li><a href="sei-disoccupato.html">Sei disoccupato?</a></li><li><a href="vuoi-formarti.html">Vuoi formarti?</a></li><li><a href="hai-un-idea.html">Hai un'idea?</a></li></ul></nav>
+      <div>
+        <h2>Accreditamenti</h2>
+        <p>Accreditata dalla Regione Calabria per la Formazione (dal 2006) e per i Servizi al Lavoro (dal 2017).</p>
+        <div class="social"><a href="https://www.facebook.com/Midiascrl" target="_blank" rel="noopener noreferrer" aria-label="Facebook di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.500V7c0-.8.4-1 1-1h2V2.500h-3c-3 0-4 2-4 4.300v1.700H7.500V12H10v9.500h4V12h2.700l.5-3.500H14Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/midiascrl" target="_blank" rel="noopener noreferrer" aria-label="Instagram di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.200" cy="6.800" r="1.200" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/midiascrl" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><rect x="3.500" y="9" width="4" height="11.500"/><circle cx="5.500" cy="5.200" r="2.200"/><path d="M10 9h3.800v1.700c.6-1.100 2-2 3.900-2 3.200 0 3.800 2.100 3.800 4.800v7H17.500v-6.200c0-1.500 0-3.200-2-3.200s-2.300 1.500-2.300 3.100v6.300H10V9Z"/></g></svg></a></div>
+      </div>
+    </div>
+    <div class="riga"><span>© 2026 Midia Scrl</span><a href="privacy.html">Privacy</a><a href="cookie.html">Cookie</a><button type="button" data-cookie>Preferenze cookie</button></div>
+  </div>
+</footer>
+<section class="cookie" id="cookie" aria-label="Preferenze sui cookie" hidden>
+  <div class="w" style="width:min(1200px,100%)">
+    <h2 tabindex="-1">Cookie</h2>
+    <p>Usiamo cookie tecnici per far funzionare il sito. Con il tuo consenso usiamo anche cookie di statistica (Google Analytics) e di marketing (Meta e Google Ads), per capire come arrivi da noi e misurare le nostre campagne. Puoi accettare, rifiutare o scegliere; puoi cambiare idea quando vuoi da «Preferenze cookie» in fondo alla pagina. <a href="cookie.html">Informativa sui cookie</a></p>
+    <fieldset hidden><legend>Scegli quali cookie accettare</legend>
+      <div class="spunta"><input type="checkbox" id="c-necessari" name="necessari" checked disabled><label for="c-necessari"><strong>Necessari</strong> (sempre attivi): fanno funzionare il sito e ricordano questa scelta.</label></div>
+      <div class="spunta"><input type="checkbox" id="c-statistiche" name="statistiche"><label for="c-statistiche"><strong>Statistiche</strong>: Google Analytics conta le visite e registriamo da quale campagna arrivi (per 90 giorni), così sappiamo quali annunci funzionano.</label></div>
+      <div class="spunta"><input type="checkbox" id="c-marketing" name="marketing"><label for="c-marketing"><strong>Marketing</strong>: Meta Pixel e Google Ads misurano i risultati delle nostre pubblicità su Facebook, Instagram e Google.</label></div>
+    </fieldset>
+    <div class="scelta-c"><button class="btn" type="button" data-chiudi>Rifiuta</button><button class="btn" type="button" data-chiudi>Accetta</button><button class="btn btn-3" type="button" data-personalizza>Personalizza</button><button class="btn btn-2" type="button" data-salva hidden>Salva le scelte</button></div>
+  </div>
+</section>
+<script src="script.js"></script>
+<script src="script-moduli.js"></script>
+</body>
+</html>

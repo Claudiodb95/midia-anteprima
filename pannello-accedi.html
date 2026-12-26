@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Accedi | Midia Gestione</title>
+<link rel="icon" href="img/midia-simbolo.svg">
+<link rel="stylesheet" href="stile.css">
+<link rel="stylesheet" href="stile-moduli.css">
+</head>
+<body class="pan pan-ingresso" data-pagina="pannello-accedi">
+<a class="salta" href="#contenuto">Salta al contenuto</a>
+<header><img src="img/midia-logo.svg" alt="Midia" width="739" height="245"><span>Gestione</span></header>
+<main id="contenuto">
+<div class="solo-tel riq"><h1>Usa un PC autorizzato</h1><p>Il pannello si usa solo da un PC autorizzato. Da telefono e tablet non si può entrare né chiedere l'autorizzazione.</p><div><a class="btn btn-2" href="home.html">Vai al sito</a></div></div><div class="solo-pc-i pila-l"><div class="riq" data-passo-a="1"><h1>Accedi alla gestione</h1><div data-caso="scaduta:1" hidden><div class="alert "><p>Sessione scaduta</p><div><p>Per proteggere i dati, la sessione del pannello si chiude dopo 60 minuti senza attività o 8 ore dall'accesso. Accedi di nuovo per continuare.</p></div></div></div><form data-m="gestione-1" novalidate><div class="riassunto-spazio"></div><div class="campo "><label for="k-email">Email</label><input type="email" id="k-email" name="email" autocomplete="email"></div><div class="campo "><label for="k-password">Password</label><input type="password" id="k-password" name="password" autocomplete="current-password"></div><button class="btn pieno" type="submit">Accedi</button></form><div><button type="button" class="link testo-b" id="staff-dim">Password dimenticata?</button><div id="staff-dim-c" hidden class="pila-s"><form data-m="gestione-dim" novalidate data-ok-t="Richiesta ricevuta" data-ok="Se l'indirizzo corrisponde a un account, riceverai un'email con il link per scegliere una nuova password. Il link vale per un'ora."><div class="riassunto-spazio"></div><div class="campo "><label for="k-dim">Email per il recupero</label><input type="email" id="k-dim" name="email" data-obb="Inserisci un indirizzo email valido." data-re="^[^\s@]{1,64}@[^\s@]{1,255}\.[^\s@]{2,}$" data-rem="Inserisci un indirizzo email valido." aria-required="true"></div><div class="esito-spazio" aria-live="polite"></div><div><button class="btn btn-2" type="submit">Invia il link</button></div></form></div></div></div>
+<div class="riq" data-passo-a="2" hidden><h1 tabindex="-1">Codice dal telefono</h1><p>Apri sul telefono l'app dei codici (Google Authenticator o Microsoft Authenticator) e scrivi quello di Midia Scrl.</p><form data-m="gestione-2" novalidate><div class="riassunto-spazio"></div><div class="campo "><label for="k-code">Codice di 6 cifre</label><input type="text" id="k-code" name="code" data-obb="Scrivi le 6 cifre che vedi sul telefono." data-re="^\d{3} ?\d{3}$" data-rem="Scrivi le 6 cifre che vedi sul telefono." aria-required="true" inputmode="numeric" autocomplete="one-time-code" maxlength="7"></div><fieldset class="opzioni lunghe proto"><legend>Prototipo: che PC è questo?</legend><div><label><input type="radio" name="pc" value="si" checked><span>Già autorizzato<small>Si apre il cruscotto.</small></span></label><label><input type="radio" name="pc" value="no"><span>Non ancora autorizzato<small>Si apre la richiesta di autorizzazione.</small></span></label></div></fieldset><div class="azioni"><button class="btn " type="submit">Entra</button><button class="btn btn-2" type="button" id="g-esci">Esci</button></div></form><p class="piano">Hai perso o cambiato il telefono? Chiedi a un amministratore di scollegare quello vecchio: poi colleghi il nuovo.</p></div>
+<details class="apribile riq"><summary>Metti Midia Gestione tra le app di questo PC</summary><div class="pila-s"><p><strong>Con Chrome:</strong> tre puntini in alto a destra › Trasmetti, salva e condividi › Installa pagina come app.</p><p><strong>Con Edge:</strong> tre puntini in alto a destra › App › Installa questo sito come app.</p></div><div class="esito-spazio" aria-live="polite" id="esito-inst"></div><div><button class="btn btn-2 btn-s" type="button" data-fatto="Prototipo: qui il browser chiede conferma, poi Midia Gestione compare tra le app del PC con la sua icona." data-fatto-t="Installazione" data-in="esito-inst">Installa</button></div></details><aside class="proto" aria-label="Note del prototipo"><p><strong>Prototipo.</strong> Email, password e codice inventati: vuoti mostrano l'errore.</p><ul><li><a href="pannello-accedi.html?scaduta=1">Sessione scaduta</a></li></ul></aside></div>
+</main>
+<script src="script.js"></script>
+<script src="script-moduli.js"></script>
+</body>
+</html>

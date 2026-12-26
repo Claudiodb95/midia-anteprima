@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corsi | Midia</title>
+<link rel="icon" href="img/midia-simbolo.svg">
+<link rel="stylesheet" href="stile.css">
+<style>@media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }</style>
+</head>
+<body>
+<a class="salta" href="#contenuto">Salta al contenuto</a>
+<header class="testata">
+  <div class="w">
+    <a class="logo" href="home.html" aria-label="Midia Scrl, home"><img src="img/midia-logo.svg" alt="Midia Scrl" width="739" height="245"></a>
+    <nav class="voci" aria-label="Principale"><ul><li><a href="catalogo.html" aria-current="page">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <div class="testata-dx">
+      <a class="btn btn-s area" href="accedi.html"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.7-6 7.5-6s6.700 2 7.500 6"/></svg>Area Iscritti</a>
+      <button class="icona-btn apri" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h16M4 12h16M4 16.5h16"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Menu mobile"><ul><li><a href="catalogo.html" aria-current="page">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li></ul></nav>
+    <a class="btn" href="accedi.html">Area Iscritti</a>
+  </div>
+</header>
+<main id="contenuto">
+<div class="pagina foto piccola">
+  <div class="w">
+    <div><h1>Corsi</h1><p class="intro">Scegli per chi è il corso, oppure scrivi quello che cerchi.</p></div>
+    <span class="luna"><span class="tondo"><img src="img/formazione-1600.webp" alt="Quaderno e penna su un tavolo, sullo sfondo un docente parla ai corsisti" width="1600" height="1067" style="object-position:74% 40%" fetchpriority="high"></span></span>
+  </div>
+</div>
+<div class="w">
+  <form class="filtri" id="filtri" aria-label="Filtra i corsi" onsubmit="return false">
+    <fieldset class="per-chi"><legend>Per chi è il corso?</legend><div class="scelte"><label class="scelta"><input type="radio" name="audience" value="" checked>Tutti i corsi</label><label class="scelta"><input type="radio" name="audience" value="lavoro">Se cerchi lavoro</label><label class="scelta"><input type="radio" name="audience" value="tutti">Per tutti</label><label class="scelta"><input type="radio" name="audience" value="imprese">Per le imprese</label></div></fieldset>
+    <div class="filtri-g">
+      <div class="campo cerca"><label for="f-q">Cerca nei corsi</label><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg><input id="f-q" name="q" type="search" maxlength="100"></div>
+      <div class="campo piu base"><label for="f-area">Materia</label><select id="f-area" name="area"><option value="">Tutte</option><option>Informatica</option><option>Servizi alla persona</option></select></div>
+      <div class="campo piu base"><label for="f-funding">Costo</label><select id="f-funding" name="funding"><option value="">Tutti</option><option value="gratuito">Gratuito</option><option value="voucher">Con voucher</option><option value="non_finanziato">A pagamento</option></select></div>
+      <button class="btn btn-2 apri-filtri" type="button" aria-expanded="false"><b>Altri</b><span>filtri</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.500l6 6 6-6"/></svg></button>
+      <div class="campo piu"><label for="f-program">Programma</label><select id="f-program" name="program"><option value="">Tutti</option><option>GOL</option><option>Voucher formazione continua</option></select></div>
+      <div class="campo piu"><label for="f-mode">Come si segue</label><select id="f-mode" name="mode"><option value="">Tutti</option><option>In aula</option><option>In aula e online</option><option>Online</option></select></div>
+      <div class="campo piu"><label for="f-status">Iscrizioni</label><select id="f-status" name="status"><option value="">Tutte</option><option value="aperte">Puoi iscriverti</option><option value="iscrizioni_chiuse">Iscrizioni chiuse</option><option value="in_corso">In corso</option><option value="terminato">Terminato</option></select></div>
+    </div>
+  </form>
+  <div class="esito"><p role="status" id="conta">4 corsi trovati</p><button class="btn btn-3 btn-s azzera" id="azzera" type="button" hidden>Vedi tutti i corsi</button></div>
+  <section class="gruppo" aria-labelledby="g1"><h2 id="g1"><span class="stato stato-aperto" style="font-weight:inherit">Puoi iscriverti</span></h2><p class="piano">Se la data non c'è ancora, ti diciamo noi quando inizia.</p>
+      <article class="corso a-lavoro" data-area="Servizi alla persona" data-program="GOL" data-funding="finanziato" data-mode="In aula e online" data-status="iscrizioni_aperte" data-audience="persone lavoro">
+        <span class="luna"><span class="tondo"><img src="img/socio-sanitari-800.webp" alt="" width="800" height="533" style="object-position:60% 62%" loading="lazy"></span></span>
+        <div class="nome"><h3><a href="corso.html">Facilitatore linguistico e di accompagnamento</a></h3><p class="riga-stato" style="display:flex;flex-wrap:wrap;align-items:center;gap:0 1rem"><span class="tag">Se cerchi lavoro</span></p></div>
+        <div class="corpo"><p class="piano">Percorso di qualifica del Programma GOL per accogliere, orientare e accompagnare persone straniere nell'accesso ai servizi.</p>
+          <p class="costo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.300 8.700a4.300 4.300 0 1 0 0 6.600M7 11h5.500M7 13.200h5"/></svg><span><strong>Gratuito.</strong> Lo paga il programma GOL, che aiuta a entrare o rientrare nel lavoro.</span></p>
+          <ul class="dati"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg>Date da decidere</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3.500 4.800v13.400c3.500-.3 6.500.2 8.500 1.700 2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500v13.400"/></svg>Servizi alla persona</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v2.500M8 20.500l4-2 4 2M8 8.500h8M8 11.500h4.500"/></svg>In aula e online</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500c4.600-4.600 7-8.200 7-11.500a7 7 0 1 0-14 0c0 3.300 2.400 6.900 7 11.500z"/><circle cx="12" cy="10" r="2.500"/></svg>Via Lissania 22, Lamezia Terme</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.300l3.500 2"/></svg>600 ore, di cui 150 di stage</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.500"/><path d="M8.500 13.500L7 21.500l5-2.500 5 2.500-1.500-8"/></svg>Attestato di qualifica professionale</li></ul></div>
+        <div class="vai"><a class="btn" href="corso.html">Vedi il corso<span class="solo-lettore">: Facilitatore linguistico e di accompagnamento</span></a></div>
+      </article>
+      <article class="corso a-imprese" data-area="Informatica" data-program="Voucher formazione continua" data-funding="finanziato" data-mode="In aula" data-status="raccolta_adesioni" data-audience="imprese">
+        <span class="luna"><span class="tondo"><img src="img/imprese-800.webp" alt="" width="800" height="533" style="object-position:45% 65%" loading="lazy"></span></span>
+        <div class="nome"><h3><a href="corso-excel.html">Advanced Excel</a></h3><p class="riga-stato" style="display:flex;flex-wrap:wrap;align-items:center;gap:0 1rem"><span class="tag">Per le imprese</span></p></div>
+        <div class="corpo"><p class="piano">Excel avanzato per dipendenti di aziende, finanziabile con i voucher per la formazione continua.</p>
+          <p class="costo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.300 8.700a4.300 4.300 0 1 0 0 6.600M7 11h5.500M7 13.200h5"/></svg><span><strong>Con voucher.</strong> Il voucher è un buono della Regione Calabria: può pagare il corso quando il bando è aperto.</span></p>
+          <ul class="dati"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg>Date da decidere</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3.500 4.800v13.400c3.500-.3 6.500.2 8.500 1.700 2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500v13.400"/></svg>Informatica</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v2.500M8 20.500l4-2 4 2M8 8.500h8M8 11.500h4.500"/></svg>In aula</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500c4.600-4.600 7-8.200 7-11.500a7 7 0 1 0-14 0c0 3.300 2.400 6.900 7 11.500z"/><circle cx="12" cy="10" r="2.500"/></svg>Via Lissania 22, Lamezia Terme</li></ul></div>
+        <div class="vai"><a class="btn" href="corso-excel.html">Vedi il corso<span class="solo-lettore">: Advanced Excel</span></a></div>
+      </article>
+      <article class="corso a-lavoro" data-area="Informatica" data-program="GOL" data-funding="finanziato" data-mode="In aula" data-status="raccolta_adesioni" data-audience="persone lavoro">
+        <span class="luna"><span class="tondo"><img src="img/informatica-800.webp" alt="" width="800" height="533" style="object-position:35% 60%" loading="lazy"></span></span>
+        <div class="nome"><h3><a href="corso-icdl.html">ICDL Base</a></h3><p class="riga-stato" style="display:flex;flex-wrap:wrap;align-items:center;gap:0 1rem"><span class="tag">Se cerchi lavoro</span></p></div>
+        <div class="corpo"><p class="piano">Competenze digitali di base con certificazione ICDL, nell'ambito del Programma GOL.</p><p class="sigla">ICDL è la «patente» del computer: un certificato che dimostra che lo sai usare.</p>
+          <p class="costo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.300 8.700a4.300 4.300 0 1 0 0 6.600M7 11h5.500M7 13.200h5"/></svg><span><strong>Gratuito.</strong> Lo paga il programma GOL, che aiuta a entrare o rientrare nel lavoro.</span></p>
+          <ul class="dati"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg>Date da decidere</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3.500 4.800v13.400c3.500-.3 6.500.2 8.500 1.700 2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500v13.400"/></svg>Informatica</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v2.500M8 20.500l4-2 4 2M8 8.500h8M8 11.500h4.500"/></svg>In aula</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500c4.600-4.600 7-8.200 7-11.500a7 7 0 1 0-14 0c0 3.300 2.400 6.900 7 11.500z"/><circle cx="12" cy="10" r="2.500"/></svg>Via Lissania 22, Lamezia Terme</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="5.500"/><path d="M8.500 13.500L7 21.500l5-2.500 5 2.500-1.500-8"/></svg>Certificazione ICDL Base</li></ul></div>
+        <div class="vai"><a class="btn" href="corso-icdl.html">Vedi il corso<span class="solo-lettore">: ICDL Base</span></a></div>
+      </article>
+      <article class="corso a-formazione" data-area="Informatica" data-program="" data-funding="non_finanziato" data-mode="In aula" data-status="raccolta_adesioni" data-audience="persone tutti">
+        <span class="luna"><span class="tondo segno"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.500" width="18" height="12" rx="2"/><path d="M9 20h6M12 16.500V20"/></svg></span></span>
+        <div class="nome"><h3><a href="corso-pcacademy.html">PCAcademy Gymnasium — la tua palestra del computer</a></h3><p class="riga-stato" style="display:flex;flex-wrap:wrap;align-items:center;gap:0 1rem"><span class="tag">Per tutti</span></p></div>
+        <div class="corpo"><p class="piano">La linea PCAcademy aiuta a superare le difficoltà con PC, tablet e smartphone: Gymnasium è la palestra per fare pratica.</p>
+          <p class="costo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.300 8.700a4.300 4.300 0 1 0 0 6.600M7 11h5.500M7 13.200h5"/></svg><span><strong>A pagamento:</strong> chiedi il costo alla segreteria.</span></p>
+          <ul class="dati"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg>Date da decidere</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.500C10 5 7 4.500 3.500 4.800v13.400c3.500-.3 6.500.2 8.500 1.700 2-1.500 5-2 8.500-1.700V4.800C17 4.500 14 5 12 6.500zM12 6.500v13.400"/></svg>Informatica</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v2.500M8 20.500l4-2 4 2M8 8.500h8M8 11.500h4.500"/></svg>In aula</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.500c4.600-4.600 7-8.200 7-11.500a7 7 0 1 0-14 0c0 3.300 2.400 6.900 7 11.500z"/><circle cx="12" cy="10" r="2.500"/></svg>Via Lissania 22, Lamezia Terme</li></ul></div>
+        <div class="vai"><a class="btn" href="corso-pcacademy.html">Vedi il corso<span class="solo-lettore">: PCAcademy Gymnasium — la tua palestra del computer</span></a></div>
+      </article>
+  </section>
+  <div class="vuoto" id="vuoto" hidden><span class="luna"><span class="tondo segno"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.500"/><path d="M16 16l4.500 4.500"/></svg></span></span><h2>Nessun corso trovato</h2><p class="piano">Prova con un'altra parola, oppure guarda tutti i corsi.</p><button class="btn btn-2 azzera" type="button">Vedi tutti i corsi</button></div>
+  <section class="invito" aria-labelledby="invito">
+    <span class="bus"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M16 8l-2.5 5.5L8 16l2.5-5.5z"/></svg></span>
+    <div><h2 id="invito">Non sai quale scegliere?</h2><p class="piano">Rispondi a qualche domanda: ti suggeriamo corsi e servizi adatti a te.</p></div>
+    <a class="btn" href="assistente.html">Trova il tuo percorso</a>
+  </section>
+</div>
+</main>
+
+<button class="guida" type="button" aria-haspopup="dialog" data-apre-assistente aria-label="Serve aiuto? Apri l'assistente"><img src="img/midia-simbolo.svg" alt="" width="52" height="52"></button>
+<footer class="piede su-blu">
+  <div class="w">
+    <section class="novita" data-novita aria-labelledby="nov-t">
+      <div><h2 id="nov-t">Vuoi ricevere le novità di Midia?</h2><p>Corsi e notizie nella tua email. Per maggiorenni.</p></div>
+      <form novalidate>
+        <div class="campo"><label for="nov-email">La tua email</label><input id="nov-email" name="email" type="email" autocomplete="email" maxlength="254"></div>
+        <div class="spunta"><input type="checkbox" id="nov-ok" name="ok"><label for="nov-ok">Ho almeno 18 anni e voglio ricevere la newsletter di Midia. Ho letto l'<a href="privacy.html">informativa sulla privacy</a>.</label></div>
+        <button class="btn" type="submit">Ricevi la newsletter</button>
+      </form>
+    </section>
+    <div class="piede-g">
+      <div>
+        <img src="img/midia-logo-bianco.svg" alt="Midia Scrl" width="739" height="245">
+        <address>Via Lissania 22, 88046 Lamezia Terme (CZ)<br>P.IVA 01801900794<br>Tel. <a href="tel:+390968200150">0968 200150</a><br><a href="mailto:info@midia.it">info@midia.it</a><br>PEC <a href="mailto:midia@pec.it">midia@pec.it</a></address>
+      </div>
+      <nav aria-label="Link del sito"><h2>Esplora</h2><ul><li><a href="catalogo.html">Formazione</a></li><li><a href="servizi-al-lavoro.html">Servizi al lavoro</a></li><li><a href="imprese.html">Imprese</a></li><li><a href="consulenza.html">Consulenza</a></li><li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="blog.html">Blog</a></li><li><a href="contatti.html">Contatti</a></li><li><a href="lavora-con-noi.html">Lavora con noi</a></li><li><a href="sei-disoccupato.html">Sei disoccupato?</a></li><li><a href="vuoi-formarti.html">Vuoi formarti?</a></li><li><a href="hai-un-idea.html">Hai un'idea?</a></li></ul></nav>
+      <div>
+        <h2>Accreditamenti</h2>
+        <p>Accreditata dalla Regione Calabria per la Formazione (dal 2006) e per i Servizi al Lavoro (dal 2017).</p>
+        <div class="social"><a href="https://www.facebook.com/Midiascrl" target="_blank" rel="noopener noreferrer" aria-label="Facebook di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8.500V7c0-.8.4-1 1-1h2V2.500h-3c-3 0-4 2-4 4.300v1.700H7.500V12H10v9.500h4V12h2.700l.5-3.500H14Z" fill="currentColor"/></svg></a><a href="https://www.instagram.com/midiascrl" target="_blank" rel="noopener noreferrer" aria-label="Instagram di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.200" cy="6.800" r="1.200" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/midiascrl" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn di Midia Scrl (si apre in una nuova scheda)"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="currentColor"><rect x="3.500" y="9" width="4" height="11.500"/><circle cx="5.500" cy="5.200" r="2.200"/><path d="M10 9h3.800v1.700c.6-1.100 2-2 3.900-2 3.200 0 3.800 2.100 3.800 4.800v7H17.500v-6.200c0-1.500 0-3.200-2-3.200s-2.300 1.500-2.300 3.100v6.300H10V9Z"/></g></svg></a></div>
+      </div>
+    </div>
+    <div class="riga"><span>© 2026 Midia Scrl</span><a href="privacy.html">Privacy</a><a href="cookie.html">Cookie</a><button type="button" data-cookie>Preferenze cookie</button></div>
+  </div>
+</footer>
+<section class="cookie" id="cookie" aria-label="Preferenze sui cookie" hidden>
+  <div class="w" style="width:min(1200px,100%)">
+    <h2 tabindex="-1">Cookie</h2>
+    <p>Usiamo cookie tecnici per far funzionare il sito. Con il tuo consenso usiamo anche cookie di statistica (Google Analytics) e di marketing (Meta e Google Ads), per capire come arrivi da noi e misurare le nostre campagne. Puoi accettare, rifiutare o scegliere; puoi cambiare idea quando vuoi da «Preferenze cookie» in fondo alla pagina. <a href="cookie.html">Informativa sui cookie</a></p>
+    <fieldset hidden><legend>Scegli quali cookie accettare</legend>
+      <div class="spunta"><input type="checkbox" id="c-necessari" name="necessari" checked disabled><label for="c-necessari"><strong>Necessari</strong> (sempre attivi): fanno funzionare il sito e ricordano questa scelta.</label></div>
+      <div class="spunta"><input type="checkbox" id="c-statistiche" name="statistiche"><label for="c-statistiche"><strong>Statistiche</strong>: Google Analytics conta le visite e registriamo da quale campagna arrivi (per 90 giorni), così sappiamo quali annunci funzionano.</label></div>
+      <div class="spunta"><input type="checkbox" id="c-marketing" name="marketing"><label for="c-marketing"><strong>Marketing</strong>: Meta Pixel e Google Ads misurano i risultati delle nostre pubblicità su Facebook, Instagram e Google.</label></div>
+    </fieldset>
+    <div class="scelta-c"><button class="btn" type="button" data-chiudi>Rifiuta</button><button class="btn" type="button" data-chiudi>Accetta</button><button class="btn btn-3" type="button" data-personalizza>Personalizza</button><button class="btn btn-2" type="button" data-salva hidden>Salva le scelte</button></div>
+  </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
